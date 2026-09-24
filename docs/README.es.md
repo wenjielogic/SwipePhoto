@@ -1,21 +1,25 @@
-# SwipePhoto para Android · 0.5.0
+# SwipePhoto para Android · 0.5.2
 
 [English](https://github.com/wenjielogic/SwipePhoto/blob/main/README.md) · [简体中文](https://github.com/wenjielogic/SwipePhoto/blob/main/docs/README.zh-CN.md) · [Español](https://github.com/wenjielogic/SwipePhoto/blob/main/docs/README.es.md)
 
-SwipePhoto 0.5.0 (código de versión 6) es una versión de prueba para Android 11 o posterior. Organiza fotos en el dispositivo en español, inglés o chino simplificado. Sin cuenta, anuncios ni compras dentro de la app.
+SwipePhoto 0.5.2 (código de versión 8) está disponible para Android 11 o posterior. Organiza fotos en el dispositivo en español, inglés o chino simplificado. Sin cuenta, anuncios ni compras dentro de la app.
 
 **Gratis para uso personal y no comercial. Se prohíben la venta, la distribución de pago y la eliminación de la atribución sin autorización. Solo se publican el APK y la documentación, no el código fuente de la aplicación.**
 
 ## Descargar
 
-- [GitHub · APK 0.5.0](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.0/SwipePhoto-0.5.0.apk)
+- [GitHub · APK 0.5.2](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SwipePhoto-0.5.2.apk)
 - [Lanzou · 1234](https://wwall.lanzn.com/b01gibclpg)
 
-China: Lanzou, código 1234. Selecciona SwipePhoto-0.5.0.apk. Puedes comprobar su integridad con el archivo oficial SHA256SUMS.txt.
+China: Lanzou, código 1234. El espejo nacional se está actualizando; usa GitHub para descargar el APK 0.5.2 verificado hasta que aparezca SwipePhoto-0.5.2.apk en la carpeta. Comprueba el nombre y el archivo oficial SHA256SUMS.txt.
+
+## Novedades de 0.5.2
+
+Las fotos siguen el dedo con una ligera inclinación y un cambio de escala. Los arrastres cortos vuelven suavemente con un efecto elástico que puedes interrumpir al tocar de nuevo. Al completar el gesto, la foto sale y la siguiente, precargada, entra con un rebote sutil. Se conserva el funcionamiento de la clasificación, deshacer y la recuperación de fotos privadas.
 
 ## Instalar o actualizar
 
-Descarga SwipePhoto-0.5.0.apk de los archivos de la versión. Ábrelo desde las descargas del navegador o el gestor de archivos y permite la instalación desde ese origen si Android lo solicita. Actualiza sobre la versión oficial anterior; no la desinstales primero. Los archivos Source code de GitHub contienen documentos de distribución, no un instalador ni el código de la app.
+Descarga SwipePhoto-0.5.2.apk de los archivos de la versión. Ábrelo desde las descargas del navegador o el gestor de archivos y permite la instalación desde ese origen si Android lo solicita. Actualiza sobre la versión oficial anterior; no la desinstales primero. Los archivos Source code de GitHub contienen documentos de distribución, no un instalador ni el código de la app.
 
 ## Cuatro direcciones
 
@@ -53,8 +57,8 @@ Escribe a ljj781325@gmail.com o abre un issue en GitHub. Incluye versión de la 
 
 - [Ayuda y recuperación](https://wenjielogic.github.io/SwipePhoto/android/es/support.html)
 - [Política de privacidad](https://wenjielogic.github.io/SwipePhoto/android/es/privacy.html)
-- [SHA-256](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.0/SHA256SUMS.txt)
+- [SHA-256](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SHA256SUMS.txt)
 - [Release history](https://github.com/wenjielogic/SwipePhoto/releases)
 - [iPhone / iOS information](https://wenjielogic.github.io/SwipePhoto/ios/es/index.html)
 
-© 2026 Wenjie Lu. Android APK: `dev.local.swipephoto`, version `0.5.0`, version code `6`.
+© 2026 Wenjie Lu. Android APK: `dev.local.swipephoto`, version `0.5.2`, version code `8`.

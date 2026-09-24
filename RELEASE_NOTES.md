@@ -1,49 +1,43 @@
-# SwipePhoto 0.5.0 · Android test release
+# SwipePhoto 0.5.2 · Soft spring animations / 柔和 Q 弹动效 / Animaciones elásticas suaves
 
-## SwipePhoto for Android
+## English
 
-SwipePhoto 0.5.0 (version code 6) is a test release for Android 11 or later. Sort photos locally in English, Simplified Chinese or Spanish. No account, advertising or in-app purchases.
+SwipePhoto 0.5.2 (version code 8) for Android 11 or later.
 
-Persistent private queue; explicit batch encryption and verified recovery files; separate confirmation to remove originals; clearer progress and recovery guidance; localized privacy and help links.
+Photos follow your finger with a gentle tilt and scale change. Short drags spring back softly and can be caught again; completed swipes glide away as the preloaded next photo springs into place. Sorting, undo and private-photo recovery keep their existing behavior.
 
-[GitHub APK](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.0/SwipePhoto-0.5.0.apk) · [Lanzou 1234](https://wwall.lanzn.com/b01gibclpg)
+[Download APK 0.5.2](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SwipePhoto-0.5.2.apk) · [SHA-256](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SHA256SUMS.txt) · [Lanzou · 1234](https://wwall.lanzn.com/b01gibclpg)
 
-China: Lanzou, access code 1234. Select SwipePhoto-0.5.0.apk. You can check its integrity against the official SHA256SUMS.txt.
+China: Lanzou, access code 1234. The domestic mirror is being updated; use GitHub for the verified 0.5.2 APK until SwipePhoto-0.5.2.apk appears in the folder. Check the filename and official SHA256SUMS.txt.
 
-Open Settings → Uninstall protection and recovery and verify/save all private photos. Keep Download/私密相册 and make an independent copy on another device. Successful .swpv files in this shared folder normally survive uninstalling; internal app data does not. Uninstalling never decrypts or restores photos automatically.
+Install over the previous official version; do not uninstall first. Keep your private recovery files and an independent backup. Uninstalling does not decrypt or restore photos automatically. The fixed recovery-file password 123456 only deters casual viewing. [Installation, privacy and recovery help](https://wenjielogic.github.io/SwipePhoto/android/en/support.html).
 
-123456 is a fixed, easy-to-guess recovery-file password, separate from your phone screen lock. It only deters casual viewing. A file manager can see the encrypted files; anyone who obtains them and knows the password can recover their contents. Do not delete the files. Phone loss, factory reset or deletion of the only backup can still cause loss.
+Free for personal, non-commercial use. No advertising or in-app purchases. Unauthorized sale, paid redistribution and removal of attribution are prohibited. Only the APK and documentation are published, not application source code. Creator: Wenjie Lu.
 
-Free for personal, non-commercial use. APK and documentation only; application source code is not published. Wenjie Lu. [Help and recovery](https://wenjielogic.github.io/SwipePhoto/android/en/support.html)
+## 简体中文
 
-## 轻扫相册安卓版
+轻扫相册 0.5.2（版本代码 8），支持 Android 11 及以上。
 
-轻扫相册 0.5.0（版本代码 6）是适用于 Android 11 及以上的测试版。照片在本机整理，支持简体中文、英语、西班牙语；无需账号，无广告和应用内购买。
+照片跟随手指移动，配合轻微倾斜与缩放；轻拖松手后柔和回弹，回弹中可以再次抓住。完成滑动时平滑飞出，预加载的下一张轻轻弹到位。整理、撤回和私密照片找回保持原有操作方式。
 
-新增退出后保留的待私密队列；主动批量加密并校验恢复文件；独立确认移除公开原件；完善进度与找回说明；加入三语隐私和帮助链接。
+[下载 APK 0.5.2](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SwipePhoto-0.5.2.apk) · [SHA-256](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SHA256SUMS.txt) · [蓝奏云 · 密码 1234](https://wwall.lanzn.com/b01gibclpg)
 
-[GitHub APK](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.0/SwipePhoto-0.5.0.apk) · [Lanzou 1234](https://wwall.lanzn.com/b01gibclpg)
+国内：蓝奏云，密码 1234。国内镜像正在同步；目录出现 SwipePhoto-0.5.2.apk 前，请通过 GitHub 下载已校验的 0.5.2 安装包。请核对文件名和官方 SHA256SUMS.txt。
 
-国内：蓝奏云，密码 1234，选择 SwipePhoto-0.5.0.apk；可用官方 SHA256SUMS.txt 核对完整性。
+已有官方版本请直接覆盖安装，不要先卸载。保留私密恢复文件，并另存独立备份。卸载不会自动解密或还原照片；固定恢复文件密码 123456 仅适合防止随手查看。[安装、隐私与找回帮助](https://wenjielogic.github.io/SwipePhoto/android/zh-Hans/support.html)。
 
-进入「设置 → 卸载保护与找回」，校验并保存全部私密照片。保留 Download/私密相册 文件夹，并另存一份到电脑等独立设备。已成功保存的共享 .swpv 文件通常会在卸载后保留，App 内部数据不会。卸载不会自动解密或还原照片。
+此工具免费公开，限个人非商业使用；无广告和应用内购买。禁止未经授权商用、收费分发、转售及删除署名。仅公开 APK 和说明，不公开应用源码。创作者：卢文杰。
 
-123456 是固定且容易猜到的恢复文件密码，与手机锁屏密码不同，只适合防止随手查看。文件管理器仍能看到加密文件；取得文件并知道该密码的人可以恢复内容。请勿删除文件。手机丢失、恢复出厂设置或删掉唯一备份仍会造成丢失。
+## Español
 
-此工具免费公开，限个人非商业使用。禁止未经授权商用、收费分发、转售及删除署名。只公开 APK 和说明，不公开应用源码。 卢文杰. [帮助与找回](https://wenjielogic.github.io/SwipePhoto/android/zh-Hans/support.html)
+SwipePhoto 0.5.2 (código de versión 8), para Android 11 o posterior.
 
-## SwipePhoto para Android
+Las fotos siguen el dedo con una ligera inclinación y un cambio de escala. Los arrastres cortos vuelven suavemente con un efecto elástico que puedes interrumpir al tocar de nuevo. Al completar el gesto, la foto sale y la siguiente, precargada, entra con un rebote sutil. Se conserva el funcionamiento de la clasificación, deshacer y la recuperación de fotos privadas.
 
-SwipePhoto 0.5.0 (código de versión 6) es una versión de prueba para Android 11 o posterior. Organiza fotos en el dispositivo en español, inglés o chino simplificado. Sin cuenta, anuncios ni compras dentro de la app.
+[Descargar APK 0.5.2](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SwipePhoto-0.5.2.apk) · [SHA-256](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SHA256SUMS.txt) · [Lanzou · 1234](https://wwall.lanzn.com/b01gibclpg)
 
-Cola privada persistente; cifrado por lotes y archivos de recuperación verificados; confirmación independiente para eliminar originales; indicaciones más claras de progreso y recuperación; enlaces de privacidad y ayuda en tres idiomas.
+China: Lanzou, código 1234. El espejo nacional se está actualizando; usa GitHub para descargar el APK 0.5.2 verificado hasta que aparezca SwipePhoto-0.5.2.apk en la carpeta. Comprueba el nombre y el archivo oficial SHA256SUMS.txt.
 
-[GitHub APK](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.0/SwipePhoto-0.5.0.apk) · [Lanzou 1234](https://wwall.lanzn.com/b01gibclpg)
+Actualiza sobre la versión oficial anterior; no la desinstales primero. Conserva los archivos de recuperación privados y una copia independiente. Desinstalar no restaura ni descifra las fotos automáticamente. La contraseña fija 123456 de los archivos de recuperación solo dificulta la consulta casual. [Ayuda de instalación, privacidad y recuperación](https://wenjielogic.github.io/SwipePhoto/android/es/support.html).
 
-China: Lanzou, código 1234. Selecciona SwipePhoto-0.5.0.apk. Puedes comprobar su integridad con el archivo oficial SHA256SUMS.txt.
-
-En Ajustes → Protección al desinstalar y recuperación, verifica y guarda todas las fotos privadas. Conserva Download/私密相册 y una copia independiente en otro dispositivo. Los archivos .swpv guardados correctamente en la carpeta compartida normalmente sobreviven a la desinstalación; los datos internos de la app no. Desinstalar nunca restaura ni descifra automáticamente las fotos.
-
-123456 es una contraseña fija y fácil de adivinar para los archivos de recuperación, distinta del bloqueo del teléfono. Solo dificulta la consulta casual. Un gestor de archivos puede ver los archivos cifrados; quien los obtenga y conozca la contraseña puede recuperar su contenido. No los borres. Perder el teléfono, restablecerlo o borrar la única copia puede causar pérdidas.
-
-Gratis para uso personal y no comercial. Se prohíben la venta, la distribución de pago y la eliminación de la atribución sin autorización. Solo se publican el APK y la documentación, no el código fuente de la aplicación. Wenjie Lu. [Ayuda y recuperación](https://wenjielogic.github.io/SwipePhoto/android/es/support.html)
+Gratis para uso personal y no comercial. Sin anuncios ni compras dentro de la app. Se prohíben la venta, la distribución de pago y la eliminación de la atribución sin autorización. Solo se publican el APK y la documentación, no el código fuente de la aplicación. Creador: Wenjie Lu.

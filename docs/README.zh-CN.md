@@ -1,21 +1,25 @@
-# 轻扫相册安卓版 · 0.5.0
+# 轻扫相册安卓版 · 0.5.2
 
 [English](https://github.com/wenjielogic/SwipePhoto/blob/main/README.md) · [简体中文](https://github.com/wenjielogic/SwipePhoto/blob/main/docs/README.zh-CN.md) · [Español](https://github.com/wenjielogic/SwipePhoto/blob/main/docs/README.es.md)
 
-轻扫相册 0.5.0（版本代码 6）是适用于 Android 11 及以上的测试版。照片在本机整理，支持简体中文、英语、西班牙语；无需账号，无广告和应用内购买。
+轻扫相册 0.5.2（版本代码 8）是适用于 Android 11 及以上的应用。照片在本机整理，支持简体中文、英语、西班牙语；无需账号，无广告和应用内购买。
 
 **此工具免费公开，限个人非商业使用。禁止未经授权商用、收费分发、转售及删除署名。只公开 APK 和说明，不公开应用源码。**
 
 ## 下载
 
-- [GitHub · APK 0.5.0](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.0/SwipePhoto-0.5.0.apk)
+- [GitHub · APK 0.5.2](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SwipePhoto-0.5.2.apk)
 - [Lanzou · 1234](https://wwall.lanzn.com/b01gibclpg)
 
-国内：蓝奏云，密码 1234，选择 SwipePhoto-0.5.0.apk；可用官方 SHA256SUMS.txt 核对完整性。
+国内：蓝奏云，密码 1234。国内镜像正在同步；目录出现 SwipePhoto-0.5.2.apk 前，请通过 GitHub 下载已校验的 0.5.2 安装包。请核对文件名和官方 SHA256SUMS.txt。
+
+## 0.5.2 更新
+
+照片跟随手指移动，配合轻微倾斜与缩放；轻拖松手后柔和回弹，回弹中可以再次抓住。完成滑动时平滑飞出，预加载的下一张轻轻弹到位。整理、撤回和私密照片找回保持原有操作方式。
 
 ## 安装与更新
 
-下载发布附件 SwipePhoto-0.5.0.apk，在浏览器下载列表或文件管理器中打开；系统询问时，允许该来源安装应用。已有旧版官方应用时直接覆盖安装，不要先卸载。GitHub 自动生成的 Source code 压缩包只是分发仓库文档，不是安装包，也不含应用源码。
+下载发布附件 SwipePhoto-0.5.2.apk，在浏览器下载列表或文件管理器中打开；系统询问时，允许该来源安装应用。已有旧版官方应用时直接覆盖安装，不要先卸载。GitHub 自动生成的 Source code 压缩包只是分发仓库文档，不是安装包，也不含应用源码。
 
 ## 四向滑动
 
@@ -53,8 +57,8 @@
 
 - [帮助与找回](https://wenjielogic.github.io/SwipePhoto/android/zh-Hans/support.html)
 - [隐私政策](https://wenjielogic.github.io/SwipePhoto/android/zh-Hans/privacy.html)
-- [SHA-256](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.0/SHA256SUMS.txt)
+- [SHA-256](https://github.com/wenjielogic/SwipePhoto/releases/download/v0.5.2/SHA256SUMS.txt)
 - [Release history](https://github.com/wenjielogic/SwipePhoto/releases)
 - [iPhone / iOS information](https://wenjielogic.github.io/SwipePhoto/ios/zh-Hans/index.html)
 
-© 2026 卢文杰. Android APK: `dev.local.swipephoto`, version `0.5.0`, version code `6`.
+© 2026 卢文杰. Android APK: `dev.local.swipephoto`, version `0.5.2`, version code `8`.
